@@ -42,9 +42,7 @@ public class ARImageTracker : MonoBehaviour
         //Removed Trackables
         foreach (var pair in eventArgs.removed)
         {
-            // 'removed' is a dictionary: Key is the TrackableId, Value is th
-
-       e ARTrackedImage
+            // 'removed' is a dictionary: Key is the TrackableId, Value is the ARTrackedImage
         ARTrackedImage removedImage = pair.Value;
             Debug.Log("Image removed: " + removedImage.referenceImage.name);
         }
