@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 4801937944298762077
+  m_GuidHigh: 18026735016884729473
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 4910291370877070957
+      m_GuidHigh: 2885431296221292458
+    m_SerializedTextureGuid:
+      m_GuidLow: 16430241910255274575
+      m_GuidHigh: 3143750354108030859
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 1
+    m_Name: unitylogowhiteonblack
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4994284298402809487
+      m_GuidHigh: 18269484662826316695
+    m_SerializedTextureGuid:
+      m_GuidLow: 17604896256318349528
+      m_GuidHigh: 14998762654808698890
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: DCF Template
+    m_Texture: {fileID: 0}
